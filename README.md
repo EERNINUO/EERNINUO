@@ -87,7 +87,7 @@ FPGA + 高速 DAC + 模拟前端 + SCPI，目标是一台**诚实、可复刻的
 
 如果你也在做仪器、开源硬件，或者只是路过想说句话，欢迎找我。
 - 我不太主动社交，但消息会认真回。
-- 邮箱：[eerninuo88@gmail.com](mailto:eerninuo88@gail.com)
+- 邮箱：[eerninuo88@gmail.com](mailto:eerninuo88@gmail.com)
 - 发 Issue 也行，我大概率会看到。
 - 如果找我做事：优先珠三角。其他地方？要看你的想法好不好玩。
 
